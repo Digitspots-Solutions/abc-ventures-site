@@ -1,0 +1,49 @@
+{
+  "businessName": "ABC VENTURES",
+  "industry": "Manufacturing",
+  "tone": "professional",
+  "tagline": "Quality Manufacturing Solutions for Nigeria's Growing Industries",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "Hero",
+      "copy": "ABC VENTURES - Your Trusted Manufacturing Partner in Delta State. Delivering quality manufactured products and solutions across Isoko South and beyond. With precision, reliability, and commitment to excellence, we power Nigeria's industrial growth.",
+      "imagePrompt": "Wide-angle photorealistic shot of a modern Nigerian manufacturing facility in Delta State, spacious industrial warehouse with high ceilings, organized production floor with machinery and equipment, natural lighting through large windows, professional workers in safety gear, clean organized environment, Nigerian business setting, industrial excellence, warm professional lighting, sense of productivity and quality",
+      "layout": "centered"
+    },
+    {
+      "id": "about",
+      "name": "About Us",
+      "copy": "ABC VENTURES is a leading manufacturing company based in Uzere, Isoko South, Delta State. We are dedicated to providing high-quality manufactured products and industrial solutions that meet the evolving needs of businesses across Nigeria. Our state-of-the-art facility, experienced team, and commitment to quality control ensure that every product leaving our facility meets the highest standards. We understand the unique challenges of Nigerian businesses and provide reliable, cost-effective manufacturing solutions that drive growth and success.",
+      "imagePrompt": "Professional photograph of Nigerian manufacturing team in a modern facility, diverse group of skilled workers and engineers in ABC VENTURES branded safety equipment, industrial machinery in background, collaborative work environment, Delta State setting, mix of traditional and modern manufacturing processes, sense of expertise and teamwork, bright natural lighting, documentary style photography",
+      "layout": "split"
+    },
+    {
+      "id": "services",
+      "name": "Our Services",
+      "copy": "Custom Manufacturing Solutions: Tailored production services designed to meet your specific requirements and industry standards.\n\nQuality Control & Assurance: Rigorous testing and inspection processes ensuring every product meets international quality benchmarks.\n\nSupply Chain Management: Efficient logistics and distribution services across Delta State and nationwide delivery.\n\nTechnical Consultation: Expert guidance on product development, material selection, and manufacturing optimization.\n\nMaintenance & Support: Ongoing technical support and maintenance services for sustained operational excellence.",
+      "imagePrompt": "Grid collage of Nigerian manufacturing processes, close-up shots of precision machinery in operation, quality control inspection with calipers and testing equipment, warehouse logistics with organized inventory, technical consultation meeting between engineers, maintenance work on industrial equipment, professional Nigerian industrial setting, clean modern aesthetic, documentary photography style",
+      "layout": "grid"
+    },
+    {
+      "id": "why-choose-us",
+      "name": "Why Choose ABC Ventures",
+      "copy": "Local Expertise, Global Standards: We combine deep understanding of the Nigerian market with international manufacturing best practices.\n\nProven Track Record: Years of successful projects across Isoko South and Delta State, serving businesses of all sizes.\n\nState-of-the-Art Facility: Modern equipment and technology enabling efficient, high-quality production at competitive prices.\n\nTimely Delivery: We understand that time is money. Our streamlined processes ensure your orders are completed on schedule.\n\nCustomer-Centric Approach: Your success is our priority. We work closely with clients from concept to completion, ensuring satisfaction at every stage.",
+      "imagePrompt": "Split composition showing ABC VENTURES manufacturing excellence, left side: modern Nigerian industrial facility exterior in Uzere with company signage, right side: satisfied Nigerian business clients shaking hands with ABC VENTURES representatives, industrial background, professional attire, sense of partnership and trust, Delta State business environment, bright daylight, corporate photography style",
+      "layout": "cards"
+    },
+    {
+      "id": "contact",
+      "name": "Contact Us",
+      "copy": "Ready to discuss your manufacturing needs? Get in touch with ABC VENTURES today. Whether you need a quote, technical consultation, or want to visit our facility in Uzere, our team is here to help.\n\nVisit our facility at 40 Uheri Quarter, Uzere, Isoko South, Delta State, or reach out via phone or WhatsApp. We're committed to responding to all inquiries within 24 hours.\n\nLet's build something great together.",
+      "imagePrompt": "Professional photograph of ABC VENTURES facility entrance and reception area in Uzere, welcoming modern Nigerian business office, visible company signage, well-maintained premises, professional receptionist at desk, industrial facility visible in background, Delta State architectural style, approachable yet professional atmosphere, natural lighting, sense of accessibility and openness",
+      "layout": "centered"
+    }
+  ],
+  "contact": {
+    "phone": "+234 813 886 4573",
+    "email": "info@abcventures.com.ng",
+    "address": "40 Uheri Quarter, Uzere, Isoko South, Delta State, Nigeria",
+    "whatsapp": "https://wa.me/2348138864573"
+  }
+}
